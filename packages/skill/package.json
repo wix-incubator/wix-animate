@@ -1,0 +1,12 @@
+{
+  "name": "@wix/wix-animate-skill",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Checks and tooling for the skill in skills/wix-animate.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run"
+  }
+}
