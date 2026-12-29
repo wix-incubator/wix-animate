@@ -1,0 +1,43 @@
+{
+  "name": "wix-animate",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Agent skill for authoring Experiences for @wix/interact.",
+  "license": "MIT",
+  "author": "Wix.com Ltd.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wix-incubator/wix-animate.git"
+  },
+  "type": "module",
+  "packageManager": "yarn@4.19.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach --all --topological-dev --include 'packages/*' run build",
+    "check:generated": "yarn workspaces foreach --all --include 'packages/*' run build --check",
+    "check:public": "node packages/skill/scripts/check-public.mjs",
+    "typecheck": "yarn workspaces foreach --all --include 'packages/*' run typecheck",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "test": "yarn workspaces foreach --all --include 'packages/*' run test"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "^26.0.0",
+    "@typescript-eslint/eslint-plugin": "8.59.3",
+    "@typescript-eslint/parser": "8.59.3",
+    "esbuild": "0.27.7",
+    "eslint": "10.8.1",
+    "eslint-config-prettier": "10.1.8",
+    "globals": "17.9.0",
+    "prettier": "3.8.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.8"
+  }
+}

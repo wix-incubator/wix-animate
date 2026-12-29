@@ -1,0 +1,12 @@
+node_modules/
+.yarn/
+coverage/
+tmp/
+.env
+.env.*
+.DS_Store
+.idea/
+*.log
+*.tsbuildinfo
+package-lock.json
+pnpm-lock.yaml

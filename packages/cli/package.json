@@ -1,0 +1,13 @@
+{
+  "name": "@wix/wix-animate-cli",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The command-line tool bundled into the wix-animate skill.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc",
+    "test": "vitest run"
+  }
+}

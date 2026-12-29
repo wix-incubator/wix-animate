@@ -1,0 +1,13 @@
+{
+  "name": "@wix/wix-animate-preview",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The browser runtime the wix-animate skill uses to preview Experiences.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc",
+    "test": "vitest run"
+  }
+}
